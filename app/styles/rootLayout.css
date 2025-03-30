@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Marmelad&family=Merienda:wght@300..900&family=Playwrite+NL:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.marmelad-regular {
+    font-family: "Marmelad", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+
+.rootLayoutContainer {
+    height: 400px;
+    background: linear-gradient(to bottom, #ADBBDA,#EDE8F5) ;
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+}
+
+h1{
+    color: black;
+    font-size: 1.6rem;
+}
+.navSection {
+    display: flex;
+    max-height: 100px;
+    justify-content:space-between;
+    flex: 1;
+    align-items: center;
+    margin: 10px;
+}
+.links{
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+    color: rgb(45, 43, 43);
+    font-family: "Marmelad", sans-serif;
+}
+
+.getStartedBtn{
+    background: #3651b4 ;
+    padding: 10px;
+    border-radius: 7px;
+    width: 100px;
+    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.2);
+    color: aliceblue;
+    font-size: 11px;
+}
+.heroHeading{
+    padding: 10px;
+    width: 50%;
+    height: 100%;
+    text-align: left;
+    
+}
+.heroHeading h1 {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+.heroHeading p {
+    margin-top: 10px;
+    font-size: 11px;
+    color: black;
+}
+.spanHeading{
+    color: #b3671b;
+}
+.heroHeadingBtnContainer{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+.contactBtn{
+    background: #3D52A0 ;
+    padding: 10px;
+    border-radius: 7px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.15);
+    color: white;
+}
+
+.servicesBtn {
+    background: #ffffff ;
+    padding: 10px;
+    color: #3D52A0;
+    border-radius: 7px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid  #3D52A0;
+    width: 100px;
+    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.15);
+}
