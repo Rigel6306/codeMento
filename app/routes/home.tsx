@@ -2,6 +2,7 @@ import type { Route } from "./+types/home";
 import '../styles/home.css'
 import CustomCarousel from "~/components/customCarousel";
 import AboutUsSection from "~/components/aboutUsSection";
+import OurServices from "~/components/ourServices";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -16,6 +17,9 @@ export default function Home() {
 
   <div className="aboutUsSection">
   <AboutUsSection/>
+  </div>
+  <div className="servicesSection">
+    <OurServices/>
   </div>
 
    
