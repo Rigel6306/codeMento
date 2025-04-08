@@ -1,6 +1,7 @@
 import React from 'react'
 import { NavLink } from 'react-router'
 import "../app/styles/rootLayout.css"
+import logo from '../app/assets/logo.png'
 function RootLayout() {
 
   const handleClick = () => {
@@ -10,9 +11,10 @@ function RootLayout() {
   return (
     <div className='rootLayoutContainer'>
 
-      <div className="navSection"> 
+      <div className="navSection">
         <div className="logo">
-          <h1>Logo</h1>
+         <img src={logo} className='logo' alt="" />
+         <h1>CodeMentorian.com</h1>
         </div>
         <div className="links">
           <div className="link"><NavLink>Home</NavLink> </div>
@@ -28,17 +30,17 @@ function RootLayout() {
         </div>
       </div>
       <div className="heroHeading">
-          <h1>We <span className='spanHeading'>Develop</span>
+        <h1>We <span className='spanHeading'>Develop</span>
           <br />Websites,
-          <br />Applications, and 
+          <br />Applications, and
           <br />Brands.
-           </h1>
-      
-          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nisi corrupti architecto tempore nihil </p>
-          <div className="heroHeadingBtnContainer">
-            <div className='contactBtn'>Contact</div>
-            <div className='servicesBtn'>Services</div>
-          </div>
+        </h1>
+
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nisi corrupti architecto tempore nihil </p>
+        <div className="heroHeadingBtnContainer">
+          <div className='contactBtn'>Contact</div>
+          <div className='servicesBtn'>Services</div>
+        </div>
       </div>
       <div className="heroImmage">
 

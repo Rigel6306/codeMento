@@ -1,6 +1,8 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 import '../styles/home.css'
+import CustomCarousel from "~/components/customCarousel";
+import AboutUsSection from "~/components/aboutUsSection";
+
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "New React Router App" },
@@ -8,7 +10,16 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
+
 export default function Home() {
-  return <div className="container">
+  return <div className="homeContainer ">
+
+  <div className="aboutUsSection">
+  <AboutUsSection/>
+  </div>
+
+   
+      
+     
   </div>;
 }
