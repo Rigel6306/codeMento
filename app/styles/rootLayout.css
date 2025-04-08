@@ -8,12 +8,22 @@
 
 .rootLayoutContainer {
     height: 400px;
-    background: linear-gradient(to bottom, #ADBBDA,#EDE8F5) ;
+    background: linear-gradient(to bottom, #adbbda8e,#ede8f576) ;
     display: flex;
     flex-direction: column;
-    flex: 2;
+ 
 }
 
+.logo{
+    display: flex;
+    margin: 10px;
+    max-width: 120px;
+    max-height: 100px;
+    border-radius: 180px;
+    justify-self:center;
+    opacity: 0.9;
+    align-items: center;
+}
 h1{
     color: black;
     font-size: 1.6rem;
@@ -93,4 +103,41 @@ h1{
     border: 1px solid  #3D52A0;
     width: 100px;
     box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.15);
+}
+
+
+
+@media (max-width: 768px){
+    .rootLayoutContainer {
+    height: 300px;
+ 
+}
+
+h1{
+  
+    font-size: 1rem;
+}
+
+.links{
+  gap: 10px;
+    font-size: 10px;
+  
+}
+
+.heroHeading h1 {
+  
+    font-size: 1rem;
+}
+
+.getStartedBtn{
+    background: #3651b4 ;
+    padding: 5px;
+    border-radius: 7px;
+    width: 70px;
+    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.2);
+    color: aliceblue;
+    font-size: 11px;
+    transition: all ease 600ms;
+}
+
 }
