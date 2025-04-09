@@ -5,6 +5,7 @@ const OurServices = () => {
     return ( 
 
         <div className="servicesContainer">
+           
             <div className="serviceCard">
                 <div className="serviceIcon"></div>
                 <div className="serviceHeading">

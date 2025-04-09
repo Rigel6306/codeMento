@@ -12,17 +12,15 @@ html,
   box-sizing: border-box;
 }
 body {
-
-  background-image:url('./assets/images/vivid-blurred-colorful-background.jpg');
-  background-repeat: no-repeat;
-  background-size: cover;
   display: flex;
   flex-direction: column;
- 
+  background-image: url('./assets//images/bckImg3.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 .homeContainer{
 display: flex;
-margin: 10px;
+
 height: 450px;
 }
 
@@ -30,12 +28,14 @@ height: 450px;
   display: flex;
   align-items: center;
   justify-content: center;
+  word-wrap: break-word;
   height: 300px;
   width: 100%;
   transition: all 600ms;
   padding: 50px;
   font-size: 1.3rem;
   text-align: right;
+  text-justify:distribute,
 }
 .missionContainer{
   display: flex;
@@ -45,6 +45,7 @@ height: 450px;
  text-align: right;
  padding: 50px;
  font-size: 1.3rem;
+ text-justify: "center";
 }
 
 
@@ -53,29 +54,33 @@ height: 450px;
   align-items: center;
   justify-content: center;
   height: 300px;
-  width: 100%;
-  padding: 50px;
-  font-size: 1.3rem;
-  text-align: right;
+ text-align: right;
+ padding: 50px;
+ font-size: 1.3rem;
+ text-justify: "center";
+
 }
 
 /* About Us Animated Carousel Section */
 .aboutUsSection{
   display: flex;
-  height: 500px;
+  height: 150vh;
+  margin: 10px 0px;
 
 }
 .aboutUsContainer{
   flex: 1;
   border-radius: 15px;
   display: flex;
-  padding: 10px;
+
   font-size: 1.5rem;
   font-family:Verdana, Geneva, Tahoma, sans-serif;
-  margin: 10px;
-  
+ 
+
+  justify-content: center;
   
 }
+
 
 .circularAnimation{
   display: flex;
@@ -86,13 +91,16 @@ height: 450px;
   border-radius: 30px;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
 }
 .carouselContainer{
   display: flex;
   background-image: url('./assets/images/carouselBck.svg');
   background-size: cover;
   flex: 1;
-  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
 
   
 }

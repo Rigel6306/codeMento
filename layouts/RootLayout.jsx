@@ -8,20 +8,28 @@ function RootLayout() {
   const handleClick = () => {
     console.log('btn Clicked')
   }
-  const colorsList = ["#283a6c","#015869","#7088c6","#00b2a4","#b5b9dc","#1E67C6","#DD335C","#13FFAA","#8F30A1","#46B3A5","#F6D68D","#8F30A1","#580C82","#2E6D92"]
+  const colorsList = ["#286a94","#5c1c86 ","#1c6e86 ","#6e1c86 ","#1e1c86 "]
+  const colorList2 = ["#000000","#ffffff"]
   const changingColor = useMotionValue(colorsList[0])
+  const changingColor2 = useMotionValue(colorList2[0])
 
-
-  const bckImg = useMotionTemplate`radial-gradient(120% 120% at 30% 30%,rgba(0, 0, 0, 0.98) 50%,${changingColor})`
+  const bckImg = useMotionTemplate`radial-gradient(125% 125% at 50% 0%, black 50%, ${changingColor})`
 
   const shadow = useMotionTemplate`0px 5px 50px  ${changingColor}`
 
   useEffect(()=>{
       animate(changingColor,colorsList,{
         ease:'easeInOut',
-        duration:25,
+        duration:10,
         repeat:Infinity,
         repeatType:"mirror",
+      })
+      animate(changingColor2,colorList2,{
+        ease:'easeInOut',
+        duration:15,
+        repeat:Infinity,
+        repeatType:"mirror",
+
       })
   },[])
 
@@ -55,7 +63,11 @@ function RootLayout() {
       </div>
       <div className="heroHeading">
         <h1>We <span className='spanHeading'>Develop</span>
-          <br />Websites,
+          <br />{
+            "Websites".split("").map((leter,i)=>(
+              <span className='textHover' key={i}>{leter}</span>
+            ))
+          }
           <br />Applications, and
           <br />Brands.
         </h1>

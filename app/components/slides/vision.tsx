@@ -5,7 +5,7 @@ const Vision = () => {
       
             <div className="visionContainer text-lime-50 " key={1}>
                  
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam fuga exercitationem magni distinctio quas nobis! Culpa dicta deleniti cupiditate eius ipsum sed quod maiores asperiores? Quaerat error fugit alias exercitationem?
+                        Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit. Aperiam fuga exercitationem magni <br/>distinctio quas nobis! Culpa dicta <br/>deleniti cupiditate eius ipsum sed<br/> quod maiores asperiores?<br/>  Quaerat error fugit alias exercitationem?
                   
             </div>
        

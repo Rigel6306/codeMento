@@ -1,15 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Marmelad&family=Merienda:wght@300..900&family=Playwrite+NL:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
 .marmelad-regular {
     font-family: "Marmelad", sans-serif;
     font-weight: 400;
     font-style: normal;
   }
 
+  .poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
 
 .rootLayoutContainer {
     height: 450px;
     display: flex;
     flex-direction: column;
+
     margin: 10px;
     border-radius: 15px;
     padding: 10px;
@@ -42,7 +52,7 @@
     display: flex;
     gap: 10px;
     font-family: "Marmelad", sans-serif;
-    background-color: #4873c2cc;
+    background-color: #656f81d2;
     padding: 10px;
     border-radius: 30px;
     align-items: center;
@@ -114,11 +124,11 @@ font-size: 1.2rem;
     
 }
 .heroHeading h1 {
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family:"Poppins", sans-serif;
     font-weight: bolder;
     font-size: 2rem;
     margin: 10px;
-    color: white;
+    color: rgb(134, 131, 131);
 }
 .heroHeading p {
     margin-top: 10px;
@@ -128,16 +138,49 @@ font-size: 1.2rem;
 .spanHeading{
     color: #b3671b;
 }
+
+.textHover{
+    font-size: 35px;
+    transition: 0.35s font-weight,0.35s color;
+}
+
+.textHover:hover{
+    cursor: pointer;
+    font-weight: 900;
+    color:rgb(238,242,255);
+    transition: 0.35s font-weight,0.35s color;
+}
+
+.textHover:hover + .textHover{
+    cursor: pointer;
+    font-weight:500;
+    color:rgb(199,210,254)
+
+}
+
+.textHover:hover + .textHover + .textHover{
+    cursor: pointer;
+    font-weight:300;
+
+
+}
+
+.textHover:has( + .textHover:hover){
+    cursor: pointer;
+    font-weight:500;
+    color:rgb(33, 197, 226)
+
+}
 .heroHeadingBtnContainer{
     margin-top: 10px;
     display: flex;
-    gap: 10px;
+    gap: 30px;
 }
 .contactBtn{
     background: #3D52A0 ;
     padding: 10px;
-    border-radius: 7px;
-    height: 30px;
+    border-radius: 17px;
+    height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -150,8 +193,8 @@ font-size: 1.2rem;
     background: #ffffff ;
     padding: 10px;
     color: #3D52A0;
-    border-radius: 7px;
-    height: 30px;
+    border-radius: 17px;
+    height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
