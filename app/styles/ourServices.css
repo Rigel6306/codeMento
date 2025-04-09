@@ -1,28 +1,30 @@
 
 .servicesContainer{
+    
+    justify-self: center;
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 10px;
+    gap: 30px;
+    margin-top: 320px;
+    margin-bottom: 320px;
     padding: 10px;
-  
-  
+    max-width: 70vw;
+ 
 }
 
 @keyframes breathing {
     0%, 100% {
-        transform: scale(1); /* Original size */
+        transform: scale(1); 
     }
     50% {
-        transform: scale(1.05); /* Slightly larger */
+        transform: scale(1.09); 
     }
 }
 .serviceCard{
     margin: 20px;
-    height: 400px;
+    height: 300px;
     background-color: rgba(125, 154, 165, 0.37);
     flex: 1 1 calc(33.33% - 100px);
-    width: 100px;
     border-radius: 15px;
     padding: 10px;
     display: flex;
@@ -36,15 +38,17 @@
     animation: breathing 5s infinite ease-in-out;
     border-radius: 15px;
     opacity: 0.7;
-    transition: all ease 300ms;
+    transition: all ease 200ms;
     gap: 10px;
+    will-change: transform;
 }
 .serviceCard:hover{
-    scale: 107%;
+    scale: 119%;
     opacity: 1;
     animation: none;
     transition: all ease 300ms;
     box-shadow: 0px 5px 25px  rgba(149, 31, 245, 0.863);
+    will-change: transform;
 }
 .serviceIcon{
     height: 100px;

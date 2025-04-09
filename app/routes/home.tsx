@@ -3,6 +3,7 @@ import '../styles/home.css'
 import CustomCarousel from "~/components/customCarousel";
 import AboutUsSection from "~/components/aboutUsSection";
 import OurServices from "~/components/ourServices";
+import { TextParallaxContentContainer } from "~/components/parallax/parallax";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -15,15 +16,13 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return <div className="homeContainer ">
 
-  <div className="aboutUsSection">
-  <AboutUsSection/>
-  </div>
-  <div className="servicesSection">
-    <OurServices/>
-  </div>
 
-   
-      
+
+
+  <TextParallaxContentContainer/>
+ 
      
   </div>;
 }
+
+
