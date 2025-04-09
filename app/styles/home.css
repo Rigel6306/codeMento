@@ -1,8 +1,6 @@
-.container{
+.homeContainer{
     display: flex;
-    width: 100vw;
-    height: 100vh;
-    background-color: #EDE8F5;
-    flex: 8;
+    flex-direction: column;
+    height: 100%;
 }
 p{color: #000;}
