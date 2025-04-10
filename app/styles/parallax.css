@@ -4,3 +4,21 @@
 .overlaySubHead{
     font-size: 3rem;
 }
+.servicesSection{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.servicesSectionHeading{
+    text-align: center;
+    font-size: 3.5rem;
+    margin-left: 20px;
+    font-weight: bolder;
+    color: rgb(31, 29, 29);
+    font-family: "Tangerine", cursive;
+    
+  }
+  

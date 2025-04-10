@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Marmelad&family=Merienda:wght@300..900&family=Playwrite+NL:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins&family=Tangerine:wght@400;700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins&family=Rochester&family=Tangerine:wght@400;700&display=swap');
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
 .marmelad-regular {
     font-family: "Marmelad", sans-serif;
@@ -13,15 +18,32 @@
     font-style: normal;
   }
   
+  .tangerine-regular {
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .tangerine-bold {
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .rochester-regular {
+    font-family: "Rochester", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
 
 
 .rootLayoutContainer {
-    height: 450px;
+   
     display: flex;
     flex-direction: column;
-
     margin: 10px;
-    border-radius: 15px;
+    border-radius: 25px;
     padding: 10px;
  
 }
@@ -37,8 +59,14 @@
     align-items: center;
 }
 .logo h1{
+    font-family: "Marmelad", sans-serif;
     color: rgb(255, 255, 255);
-    font-size: 1.6rem;
+    font-size: 1.3rem;
+    padding: 10px;
+}
+.logoSpan{
+   
+    font-size: 3.6rem;
 }
 .navSection {
     display: flex;
@@ -57,6 +85,7 @@
     border-radius: 30px;
     align-items: center;
 
+
     will-change: transform;
 }
 .link{
@@ -67,6 +96,7 @@
     align-self: center;
     height: 50px;
     transition: all ease-in 300ms;
+
     border-radius: 40px;
     will-change: transform;
 }
@@ -126,20 +156,21 @@ font-size: 1.2rem;
 
 }
 .heroHeading{
+    display: flex;
+    align-items: center;
     padding: 10px;
     width: 50%;
     height: 100%;
     text-align: left;
     margin-left: 20px;
     
-    
 }
 .heroHeading h1 {
-    font-family:"Poppins", sans-serif;
+    font-family:"Marmelad", sans-serif;
+    font-size: 3rem;
     font-weight: bolder;
-    font-size: 2.7rem;
     margin: 10px;
-    color: rgb(231, 213, 213);
+    color: rgb(165, 163, 163);
 }
 .heroHeading p {
     margin-top: 10px;
