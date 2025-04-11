@@ -1,12 +1,18 @@
 
-
+import '../../styles/aboutUsSlides.css'
 const Mission = () => {
     return (
-
-        <div className="missionContainer text-lime-50 " key={2}>
-            Lorem ipsum dolor sit amet consectetur <br/>adipisicing elit. Quia eveniet<br/> cum quos consequatur magnam aliquam ipsa reiciendis<br/> ratione recusandae repudiandae
-            <br/> soluta sed minus incidunt, rerum distinctio dolore <br/>quibusdam voluptatibus minima!
+        <>
+        <div className="missionContainer text-lime-50 " key={1}>
+            <div className="visionContents">
+                <div className='VisionHeading'>Our Vision</div>
+                 <div className="visionQuote">When the orinary isn't enough, we build the exraordinary</div>
+                <p>At Codementorian, Our approch goes beyond conventianal thinking, crafting experiences
+                that feels natural and seamlessly optimized for the way that the human brain processes information. When the orinary isn't enough, we build the exraordinary
+                </p>
+            </div>
         </div>
+        </>
       );
 }
  

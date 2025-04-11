@@ -1,0 +1,59 @@
+.visionContainer{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 30px;
+    height: 300px;
+    width: 100%;
+    transition: all 600ms;
+    text-align: right;
+    text-align: right;
+   
+       
+    
+  }
+.VisionHeading{
+    font-size: 5rem;
+}
+.visionQuote{
+    margin: 20px 0px;
+    font-size:2rem;
+}
+
+.visionContents{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    height: 100%;
+   
+}
+
+
+.missionContainer{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 30px;
+    height: 300px;
+    width: 100%;
+    transition: all 600ms;
+    text-align: right;
+    text-align: right;
+ 
+    
+  }
+.missionHeading{
+    font-size: 5rem;
+}
+.missionQuote{
+    margin: 20px 0px;
+    font-size:2rem;
+}
+
+.missionContents{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    height: 100%;
+   
+}

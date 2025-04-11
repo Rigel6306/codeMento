@@ -15,9 +15,9 @@ const AboutUsSection = () => {
       setCurr((curr) => (curr === 3 - 1 ? 0 : curr + 1))
 
     return ( 
-      <>
-      
-
+    
+      <div className="aboutUsContainer">
+               
                 <div className="circularAnimation">       
                         <CircularMotionImageCarousel descriptionNextHandler={next} />
                 </div>
@@ -25,8 +25,8 @@ const AboutUsSection = () => {
                 <div className="carouselContainer">
                     <CustomCarousel setCurr={setCurr} prev ={prev} next ={next} curr={curr}  />
                 </div>
-                </>
-
+                
+    </div>
      );
 }
  

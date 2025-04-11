@@ -1,7 +1,7 @@
 import { useState } from "react";
 import '../styles/circularMotionImageCarousel.css'
-import img1 from '../assets/circulerCarouselmages/imgC1.png'
-import img2 from '../assets/circulerCarouselmages/imgC2.png'
+import img1 from '../assets/circulerCarouselmages/vision.png'
+import img2 from '../assets/circulerCarouselmages/mision.png'
 import img3 from '../assets/circulerCarouselmages/imgC3.png'
 import { ChevronLeft, ChevronRight } from "react-feather";
 const CircularMotionImageCarousel = ({descriptionNextHandler}) => {

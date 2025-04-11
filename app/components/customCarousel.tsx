@@ -18,7 +18,7 @@ const CustomCarousel = ({
 
   
   return (
-    <div className="overflow-hidden w-full relative">
+    <div className="overflow-hidden w-full relative customCarouselContainer">
       <div
         className="flex w-full transition-transform ease duration-900"
         style={{ transform: `translateX(-${curr * 100}%)` }}
