@@ -167,7 +167,7 @@ font-size: 1.2rem;
 }
 .heroHeading h1 {
     font-family:"Marmelad", sans-serif;
-    font-size: 3rem;
+    font-size: 2rem;
     font-weight: bolder;
     margin: 10px;
     color: rgb(165, 163, 163);
@@ -181,69 +181,8 @@ font-size: 1.2rem;
     color: #9562e6;
 }
 
-.textHover{
-    font-size: 2.7rem;
-    transition: 0.35s font-weight,0.35s color;
-}
-
-.textHover:hover{
-    cursor: pointer;
-    font-weight: 900;
-    color:rgb(238,242,255);
-    transition: 0.35s font-weight,0.35s color;
-}
-
-.textHover:hover + .textHover{
-    cursor: pointer;
-    font-weight:500;
-    color:rgb(199,210,254)
-
-}
-
-.textHover:hover + .textHover + .textHover{
-    cursor: pointer;
-    font-weight:300;
 
 
-}
-
-.textHover:has( + .textHover:hover){
-    cursor: pointer;
-    font-weight:500;
-    color:rgb(33, 197, 226)
-
-}
-.heroHeadingBtnContainer{
-    margin-top: 10px;
-    display: flex;
-    gap: 30px;
-}
-.contactBtn{
-    background: #3D52A0 ;
-    padding: 10px;
-    border-radius: 17px;
-    height: 50px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100px;
-    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.15);
-    color: white;
-}
-
-.servicesBtn {
-    background: #ffffff ;
-    padding: 10px;
-    color: #5d76cf;
-    border-radius: 17px;
-    height: 50px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid  #3D52A0;
-    width: 100px;
-    box-shadow: -5px 5px 5px  rgba(0, 0, 0, 0.15);
-}
 
 
 

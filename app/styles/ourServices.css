@@ -16,13 +16,12 @@ justify-self: center;
         transform: scale(1); 
     }
     50% {
-        transform: scale(1.09); 
+        transform: scale(1.05); 
     }
 }
 .serviceCard{
     margin: 20px;
-    height: 350px;
-    width: 400px;
+ 
     background-color: rgba(125, 154, 165, 0.37);
     flex: 1 1 calc(33.33% - 100px);
     border-radius: 15px;

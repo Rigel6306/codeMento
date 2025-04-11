@@ -9,39 +9,40 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import '../../styles/parallax.css'
 
 export const TextParallaxContentContainer = () => {
+    
     const parallexMemoized  = useMemo(()=>(
     
     <div >
+            <TextParallaxContent
+                img={'app/assets/images/parallax1.jpg'}
+                subHeading={"Hello there, delightful essence"}
+                heading={"Welcome!"}
+            >       
+                <div className="aboutUsSection">
+                    <h1>What Drives Us</h1>
+                    <AboutUsSection />
+                </div>   
+        </TextParallaxContent >
+
         <TextParallaxContent
-            img={'app/assets/images/parallax1.jpg'}
-            subHeading={"Hello there, delightful essence"}
-            heading={"Welcome!"}
-        >       
-            <div className="aboutUsSection">
-                <h1>What Drives Us</h1>
-                <AboutUsSection />
-            </div>   
-    </TextParallaxContent >
+            img={'app/assets/images/parallax2.jpg'}
+            subHeading={"We do witchery in"}
+            heading={"Web and Mobile Development"}
+        >
+            <div className="servicesSection">
+                <h1 className="servicesSectionHeading">What We Offer</h1>
+                <OurServices />
+            </div>
+        </TextParallaxContent>
 
-    <TextParallaxContent
-        img={'app/assets/images/parallax2.jpg'}
-        subHeading={"We do witchery in"}
-        heading={"Web and Mobile Development"}
-    >
-        <div className="servicesSection">
-            <div className="servicesSectionHeading">What We Offer</div>
-            <OurServices />
-        </div>
-    </TextParallaxContent>
-
-    <TextParallaxContent
-        img={'app/assets/images/parallax3.jpg'}
-        subHeading={"join with us"}
-        heading={"www.codementorian.com"}
-    >             
-        <p>Footer Comming Soon</p>
-    </TextParallaxContent>
-</div>),[]
+        <TextParallaxContent
+            img={'app/assets/images/parallax3.jpg'}
+            subHeading={"join with us"}
+            heading={"www.codementorian.com"}
+        >             
+            <p>Footer Comming Soon</p>
+        </TextParallaxContent>
+    </div>),[]
 )
     return parallexMemoized
 
@@ -81,7 +82,9 @@ const StickyImage = ({ img }) => {
                 backgroundPosition: "center",
                 height: `calc(100vh - ${IMG_PADDING * 2}px)`,
                 top: IMG_PADDING,
-                scale
+                scale,
+                willChange:"transform",
+
             }}
             ref={refTarget}
             className='sticky z-0 overflow-hidden rounded-3xl'
