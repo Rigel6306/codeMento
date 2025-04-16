@@ -51,15 +51,7 @@ height: 450px;
   height: 150vh;
 
 }
-.aboutUsSection h1{
-  text-align: center;
-  font-size: 3.5rem;
-  margin-left: 20px;
-  font-weight: bolder;
-  color: rgb(97, 89, 89);
-  font-family: "Tangerine", cursive;
-  text-decoration: underline;
-}
+
 .aboutUsContainer{
   height: 90vh;
   display: flex;

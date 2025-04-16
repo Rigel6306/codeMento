@@ -16,9 +16,7 @@ const OurServices = () => {
                 <div className="serviceIcon">
                     <img src={webImg} alt="" />
                 </div>
-                <div className="serviceHeading">
-                    <h1>Full-Stack Web Development</h1>
-                </div>
+                    <h1 className="serviceHeading">Full-Stack Web Development</h1>           
                 <div className="serviceContent">
                     <p>Creating visually stunning and user-friendly websites tailored to your brand.</p>
                 </div>

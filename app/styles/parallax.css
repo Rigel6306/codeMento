@@ -10,15 +10,16 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    
 }
 
-.servicesSectionHeading{
+.parallaxPageHeading{
     text-align: center;
     font-size: 3.5rem;
     margin-left: 20px;
     font-weight: bolder;
     color: rgb(31, 29, 29);
-    font-family: "Tangerine", cursive;
+     font-family: "Marmelad", sans-serif;
     
   }
   

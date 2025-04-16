@@ -1,25 +1,26 @@
 
 
 const IMG_PADDING = 12
-import { useRef,useMemo } from "react"
+import { useRef,useMemo, useState } from "react"
 import AboutUsSection from "../aboutUsSection"
 import OurServices from "../ourServices"
 import { motion, useScroll, useTransform } from 'framer-motion'
 
 import '../../styles/parallax.css'
+import Experties from "../experties"
 
 export const TextParallaxContentContainer = () => {
-    
+
     const parallexMemoized  = useMemo(()=>(
     
-    <div >
+    <div > 
             <TextParallaxContent
                 img={'app/assets/images/parallax1.jpg'}
                 subHeading={"Hello there, delightful essence"}
                 heading={"Welcome!"}
             >       
                 <div className="aboutUsSection">
-                    <h1>What Drives Us</h1>
+                    <h1 className="parallaxPageHeading">What Drives Us</h1>
                     <AboutUsSection />
                 </div>   
         </TextParallaxContent >
@@ -30,10 +31,12 @@ export const TextParallaxContentContainer = () => {
             heading={"Web and Mobile Development"}
         >
             <div className="servicesSection">
-                <h1 className="servicesSectionHeading">What We Offer</h1>
+                <h1 className="parallaxPageHeading">What We Offer</h1>
                 <OurServices />
+                <h1 className="parallaxPageHeading">We Are Experts in</h1>
+                <Experties/>
             </div>
-        </TextParallaxContent>
+        </TextParallaxContent> 
 
         <TextParallaxContent
             img={'app/assets/images/parallax3.jpg'}
@@ -84,7 +87,6 @@ const StickyImage = ({ img }) => {
                 top: IMG_PADDING,
                 scale,
                 willChange:"transform",
-
             }}
             ref={refTarget}
             className='sticky z-0 overflow-hidden rounded-3xl'
